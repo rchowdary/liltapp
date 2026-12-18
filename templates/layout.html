@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  $robots_meta
+  <link rel="canonical" href="$canonical">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="$image_url">
+  <meta property="og:image:alt" content="A silver studio microphone in warm violet light">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="${root}assets/cadence.png">
+  <link rel="stylesheet" href="${root}assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="$root"$home_state><img src="${root}assets/cadence.png" alt="" width="34" height="34">Lilt</a>
+      <nav aria-label="Main navigation">
+        <a class="desktop-nav" href="${root}#features">Features</a>
+        <a href="${root}support/"$support_state>Support</a>
+        <a class="nav-action" href="${root}#availability">Get Lilt <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    $content
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="$root"><img src="${root}assets/cadence.png" alt="" width="30" height="30">Lilt</a>
+        <p>On-device dictation and meeting notes.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="${root}privacy/"$privacy_state>Privacy Policy</a>
+        <a href="${root}support/"$support_state>Support</a>
+        <a href="${root}data-deletion/">Data Deletion</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
